@@ -1,7 +1,6 @@
 
 
-Name: Zac Zhu                                                                                                                 
-Gender: Male 
+Name: Zac Zhu                                                                                                            Gender: Male   
 Date of birth: 02/23/1983
 Place of birth: Hubei Province
 Marital status: Married
