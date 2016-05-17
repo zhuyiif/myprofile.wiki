@@ -2,27 +2,21 @@
 
 Name: Zac Zhu  
                                                                                                            Gender: Male   
- 
 Date of birth: 02/23/1983  
-
 Place of birth: Hubei Province  
-
 Marital status: Married  
-
 Phone: +1 3104355717 (Cellular)  
- 
 E-mail: 36757049@qq.com Address: 422 S Ogden DR, Los Angeles CA 90036  
 
  Work Experience  
-
- 2011/07 – till now, Tencent Chengdu
-Title: Mobile Software Engineer 
-Responsibility: 
+2011/07 – till now, Tencent Chengdu  
+Title: Mobile Software Engineer   
+Responsibility:
 Developed New QQ Contact (iOS,Top 1 in App Store)  
-Designed and implemented Muti-Person Voice UI Module
-Refactor UI Code ,developed contact UI, search UI, and developed most of the common UI Controls.
-User Data and Log upload Module
-Fixed many Crash problems
+Designed and implemented Muti-Person Voice UI Module  
+Refactor UI Code ,developed contact UI, search UI, and developed most of the common UI Controls.  
+User Data and Log upload Module  
+Fixed many Crash problems  
 Developed QQ Contacts (50 million users,was Rank top 3 in  iOS App Store Tool Category)
 Designed and implemented Message Module UI,design a Message Data type UI framework, support text/image and voice item showing problem
 Implemented a plugin system,support install and uninstall plugins dynamically in UI level 
