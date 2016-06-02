@@ -7,7 +7,7 @@
 - Marital status: Married  
 - Phone: +1 3104355717 (Cellular)  
 - E-mail: 36757049@qq.com  
- Address: 422 S Ogden DR, Los Angeles CA 90036  
+-  Address: 422 S Ogden DR, Los Angeles CA 90036  
 
 #  Work Experience  
 ## 2011/07 – till now, Tencent Chengdu  
