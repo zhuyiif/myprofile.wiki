@@ -14,10 +14,10 @@
 Title: Mobile Software Engineer   
 Responsibility:
 ### Developed New QQ Contact (iOS,Top 1 in App Store)  
-Designed and implemented Muti-Person Voice UI Module  
-Refactor UI Code ,developed contact UI, search UI, and developed most of the common UI Controls.  
-User Data and Log upload Module  
-Fixed many Crash problems 
+- Designed and implemented Muti-Person Voice UI Module  
+- Refactor UI Code ,developed contact UI, search UI, and developed most of the common UI Controls.  
+- User Data and Log upload Module  
+- Fixed many Crash problems 
  
 ### Developed QQ Contacts (50 million users,was Rank top 3 in  iOS App Store Tool Category)  
 Designed and implemented Message Module UI,design a Message Data type UI framework, support text/image/voice  
