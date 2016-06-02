@@ -9,8 +9,8 @@
 - E-mail: 36757049@qq.com  
  Address: 422 S Ogden DR, Los Angeles CA 90036  
 
- Work Experience  
-2011/07 – till now, Tencent Chengdu  
+#  Work Experience  
+## 2011/07 – till now, Tencent Chengdu  
 Title: Mobile Software Engineer   
 Responsibility:
 Developed New QQ Contact (iOS,Top 1 in App Store)  
