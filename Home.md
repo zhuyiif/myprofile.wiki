@@ -1,12 +1,12 @@
 
 
-Name: Zac Zhu  
-                                                                                                           Gender: Male   
-Date of birth: 02/23/1983  
-Place of birth: Hubei Province  
-Marital status: Married  
-Phone: +1 3104355717 (Cellular)  
-E-mail: 36757049@qq.com  
+# Name: Zac Zhu  
+                                                                                                           - - - - Gender: Male   
+- Date of birth: 02/23/1983  
+- Place of birth: Hubei Province  
+- Marital status: Married  
+- Phone: +1 3104355717 (Cellular)  
+- E-mail: 36757049@qq.com  
  Address: 422 S Ogden DR, Los Angeles CA 90036  
 
  Work Experience  
